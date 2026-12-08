@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "br.dev.ufersa.joaolucas.natalbelinha",
+        "sha256_cert_fingerprints": ["B5:82:3E:61:83:B4:C9:79:AC:96:32:9E:39:36:C2:29:A3:2A:55:AF:BA:00:33:DB:2E:C5:3A:E1:9A:8E:FB:37"]
+      }
+    }]
