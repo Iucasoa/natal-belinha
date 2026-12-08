@@ -1,0 +1,30 @@
+{
+  "id": "/",
+  "name": "O Natal Mágico da Belinha",
+  "short_name": "Natal Belinha",
+  "description": "Ajude a Belinha a salvar o Natal: pegue presentes, acenda a árvore musical e pilote o trenó voador.",
+  "lang": "pt-BR",
+  "dir": "ltr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "portrait",
+  "background_color": "#0b1230",
+  "theme_color": "#14204a",
+  "categories": ["games", "kids", "entertainment"],
+  "prefer_related_applications": false,
+  "launch_handler": { "client_mode": "focus-existing" },
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "screenshots": [
+    { "src": "/screenshots/inicio.png", "sizes": "1080x1920", "type": "image/png", "form_factor": "narrow", "label": "Tela inicial com a Belinha" },
+    { "src": "/screenshots/fase1.png", "sizes": "1080x1920", "type": "image/png", "form_factor": "narrow", "label": "Chuva de presentes" },
+    { "src": "/screenshots/fase2.png", "sizes": "1080x1920", "type": "image/png", "form_factor": "narrow", "label": "A árvore musical" },
+    { "src": "/screenshots/fase3.png", "sizes": "1080x1920", "type": "image/png", "form_factor": "narrow", "label": "O trenó voador" },
+    { "src": "/screenshots/wide.png", "sizes": "1280x720", "type": "image/png", "form_factor": "wide", "label": "Feliz Natal" }
+  ]
+}

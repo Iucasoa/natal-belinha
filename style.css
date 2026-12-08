@@ -1,0 +1,84 @@
+* { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+
+html, body {
+  height: 100%;
+  overflow: hidden;
+  background: #0b1230;
+  font-family: "Comic Sans MS", "Chalkboard SE", "Comic Neue", ui-rounded, system-ui, sans-serif;
+  user-select: none;
+  -webkit-user-select: none;
+  overscroll-behavior: none;
+}
+
+#palco {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#tela { display: block; touch-action: none; }
+
+#som {
+  position: absolute;
+  top: calc(10px + env(safe-area-inset-top));
+  right: 10px;
+  z-index: 3;
+  width: 48px;
+  height: 48px;
+  border: 3px solid #fff;
+  border-radius: 50%;
+  background: #1f8f55;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+#painel {
+  position: absolute;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  padding: calc(68px + env(safe-area-inset-top)) 18px calc(24px + env(safe-area-inset-bottom));
+  text-align: center;
+}
+
+#painel[hidden] { display: none; }
+
+.cartao {
+  width: 100%;
+  max-width: 360px;
+  padding: 14px 16px;
+  border: 5px solid #d62839;
+  border-radius: 26px;
+  background: rgba(255, 250, 240, 0.96);
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.35);
+}
+
+h1 { color: #c1121f; font-size: clamp(22px, 7vw, 30px); line-height: 1.15; }
+p { margin-top: 6px; color: #1d3557; font-size: clamp(16px, 4.6vw, 19px); line-height: 1.35; }
+
+#botao {
+  min-width: 220px;
+  min-height: 66px;
+  padding: 10px 28px;
+  border: 5px solid #fff;
+  border-radius: 40px;
+  background: #1f8f55;
+  color: #fff;
+  font-family: inherit;
+  font-size: 26px;
+  font-weight: bold;
+  line-height: 1.1;
+  box-shadow: 0 7px 0 #12603a, 0 12px 24px rgba(0, 0, 0, 0.35);
+  cursor: pointer;
+  animation: pulsa 1.2s ease-in-out infinite;
+}
+
+#botao:active { transform: translateY(5px); box-shadow: 0 2px 0 #12603a; }
+
+@keyframes pulsa { 50% { scale: 1.05; } }
+
+@media (prefers-reduced-motion: reduce) { #botao { animation: none; } }

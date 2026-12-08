@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <title>O Natal Mágico da Belinha</title>
+  <meta name="description" content="Ajude a Belinha a salvar o Natal em uma aventura mágica de três fases!">
+  <meta name="theme-color" content="#14204a">
+  <link rel="manifest" href="/manifest.json">
+  <link rel="icon" href="/icons/icon-192.png">
+  <link rel="apple-touch-icon" href="/icons/icon-192.png">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main id="palco">
+    <canvas id="tela" aria-label="Jogo O Natal Mágico da Belinha"></canvas>
+    <button id="som" type="button" aria-label="Ligar ou desligar o som">🔊</button>
+    <section id="painel" aria-live="polite">
+      <div class="cartao">
+        <h1 id="titulo"></h1>
+        <p id="texto"></p>
+      </div>
+      <button id="botao" type="button"></button>
+    </section>
+  </main>
+
+  <script src="/game.js"></script>
+  <script>
+    if (typeof navigator.serviceWorker !== "undefined") {
+      navigator.serviceWorker.register("serviceworker.js");
+    }
+  </script>
+</body>
+</html>
